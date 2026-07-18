@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "Aarav Mehta",
+    "email": "aarav@safenet.ai",
+    "phone": "9876543210",
+    "role": "Citizen",
+    "avatar": "[i.pravatar.cc](https://i.pravatar.cc/150?img=12)",
+    "location": "Mumbai",
+    "reportsFiled": 12
+  },
+  {
+    "id": 2,
+    "name": "Neha Sharma",
+    "email": "admin@safenet.ai",
+    "phone": "9876501234",
+    "role": "Admin",
+    "avatar": "[i.pravatar.cc](https://i.pravatar.cc/150?img=32)",
+    "location": "Delhi",
+    "reportsFiled": 0
+  }
+]

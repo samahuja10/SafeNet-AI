@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment
+.env
+**/.env
+
+# Build
+dist/
+build/
+
+# Logs
+*.log
+
+# Zip files
+*.zip
+
+# Copies
+*Copy*/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Ignore zip
+*.zip
+
+# Ignore copied folders
+*Copy*/
+
+# Specific
+frontend.zip
+frontend - Copy/

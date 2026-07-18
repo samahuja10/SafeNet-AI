@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "ATM Card Skimming",
+    "lat": 19.076,
+    "lng": 72.8777,
+    "severity": "High"
+  },
+  {
+    "id": 2,
+    "title": "Fake Currency Complaint",
+    "lat": 28.6139,
+    "lng": 77.209,
+    "severity": "Medium"
+  },
+  {
+    "id": 3,
+    "title": "Phishing Incident",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "severity": "Low"
+  }
+]

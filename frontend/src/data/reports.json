@@ -1,0 +1,20 @@
+[
+  {
+    "id": 101,
+    "type": "Cyber Fraud",
+    "title": "Suspicious payment link",
+    "description": "Received a fake KYC update message.",
+    "location": "Mumbai",
+    "status": "Under Review",
+    "date": "2026-07-01"
+  },
+  {
+    "id": 102,
+    "type": "Scam Call",
+    "title": "Impersonation scam",
+    "description": "Caller claimed to be from bank support.",
+    "location": "Pune",
+    "status": "Resolved",
+    "date": "2026-07-03"
+  }
+]

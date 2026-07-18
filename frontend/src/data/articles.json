@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "How to identify phishing attempts",
+    "category": "Cyber Safety",
+    "readTime": "5 min",
+    "description": "Learn the top red flags in messages, websites, and calls."
+  },
+  {
+    "id": 2,
+    "title": "What to do after a scam call",
+    "category": "Fraud Prevention",
+    "readTime": "4 min",
+    "description": "Immediate steps to reduce risk and document evidence."
+  }
+]

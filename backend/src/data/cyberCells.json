@@ -1,0 +1,159 @@
+[
+  {
+    "state": "Delhi",
+    "city": "Delhi",
+    "contacts": [
+      {
+        "name": "Delhi Police Cyber Crime Cell",
+        "phone": "1930",
+        "email": "cybercell-dl@nic.in",
+        "address": "Cyber Police Station, Delhi Police, New Delhi, Delhi",
+        "website": "https://cybercrime.gov.in"
+      },
+      {
+        "name": "IFSO Special Cell Delhi Police",
+        "phone": "1930",
+        "email": "ifso-dl@nic.in",
+        "address": "Intelligence Fusion and Strategic Operations, Special Cell, New Delhi, Delhi",
+        "website": "https://delhipolice.gov.in"
+      }
+    ]
+  },
+  {
+    "state": "Punjab",
+    "city": "Rajpura",
+    "contacts": [
+      {
+        "name": "Cyber Crime Help Desk Rajpura Police",
+        "phone": "1930",
+        "email": "cybercrime-pb@punjabpolice.gov.in",
+        "address": "Cyber Crime Help Desk, Rajpura Police, Patiala District, Punjab",
+        "website": "https://punjabpolice.gov.in"
+      }
+    ]
+  },
+  {
+    "state": "Punjab",
+    "city": "Mohali",
+    "contacts": [
+      {
+        "name": "Punjab State Cyber Crime Cell Mohali",
+        "phone": "1930",
+        "email": "cybercrime-pb@punjabpolice.gov.in",
+        "address": "Punjab State Cyber Crime Cell, SAS Nagar, Mohali, Punjab",
+        "website": "https://punjabpolice.gov.in"
+      }
+    ]
+  },
+  {
+    "state": "Punjab",
+    "city": "Ludhiana",
+    "contacts": [
+      {
+        "name": "Cyber Crime Help Desk Ludhiana Police",
+        "phone": "1930",
+        "email": "cybercrime-pb@punjabpolice.gov.in",
+        "address": "Cyber Crime Help Desk, Ludhiana Police Commissionerate, Punjab",
+        "website": "https://punjabpolice.gov.in"
+      }
+    ]
+  },
+  {
+    "state": "Chandigarh",
+    "city": "Chandigarh",
+    "contacts": [
+      {
+        "name": "Chandigarh Police Cyber Crime Investigation Cell",
+        "phone": "1930",
+        "email": "cybercell-chd@chdpolice.gov.in",
+        "address": "Cyber Crime Investigation Cell, Chandigarh Police, Sector 17, Chandigarh",
+        "website": "https://chandigarhpolice.gov.in"
+      }
+    ]
+  },
+  {
+    "state": "Haryana",
+    "city": "Gurugram",
+    "contacts": [
+      {
+        "name": "Cyber Crime Police Station Gurugram",
+        "phone": "1930",
+        "email": "cybercrime-hry@hry.nic.in",
+        "address": "Cyber Crime Police Station, Sector 51, Gurugram, Haryana",
+        "website": "https://haryanapolice.gov.in"
+      }
+    ]
+  },
+  {
+    "state": "Haryana",
+    "city": "Panchkula",
+    "contacts": [
+      {
+        "name": "Haryana Police Cyber Crime Cell",
+        "phone": "1930",
+        "email": "cybercrime-hry@hry.nic.in",
+        "address": "Police Headquarters, Sector 6, Panchkula, Haryana",
+        "website": "https://haryanapolice.gov.in"
+      }
+    ]
+  },
+  {
+    "state": "Maharashtra",
+    "city": "Mumbai",
+    "contacts": [
+      {
+        "name": "Maharashtra Cyber Police",
+        "phone": "1930",
+        "email": "cybercell.mumbai@mahapolice.gov.in",
+        "address": "Maharashtra Cyber, World Trade Centre, Cuffe Parade, Mumbai, Maharashtra",
+        "website": "https://mahacyber.gov.in"
+      },
+      {
+        "name": "Mumbai Police Cyber Crime Cell",
+        "phone": "1930",
+        "email": "cybercrime.mumbai@mahapolice.gov.in",
+        "address": "Cyber Police Station, Bandra Kurla Complex, Mumbai, Maharashtra",
+        "website": "https://mumbaipolice.gov.in"
+      }
+    ]
+  },
+  {
+    "state": "Karnataka",
+    "city": "Bengaluru",
+    "contacts": [
+      {
+        "name": "Bengaluru City Cyber Crime Police Station",
+        "phone": "1930",
+        "email": "cybercrimepsbcp@ksp.gov.in",
+        "address": "Cyber Crime Police Station, CID Annexe Building, Carlton House, Bengaluru, Karnataka",
+        "website": "https://ksp.karnataka.gov.in"
+      }
+    ]
+  },
+  {
+    "state": "Uttar Pradesh",
+    "city": "Lucknow",
+    "contacts": [
+      {
+        "name": "Uttar Pradesh Cyber Crime Police",
+        "phone": "1930",
+        "email": "cybercrime-up@up.gov.in",
+        "address": "Cyber Crime Police Station, Lucknow, Uttar Pradesh",
+        "website": "https://uppolice.gov.in"
+      }
+    ]
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Jaipur",
+    "contacts": [
+      {
+        "name": "Rajasthan Police Cyber Crime Cell Jaipur",
+        "phone": "1930",
+        "email": "cybercrime-rj@rajasthan.gov.in",
+        "address": "Cyber Crime Police Station, Jaipur, Rajasthan",
+        "website": "https://police.rajasthan.gov.in"
+      }
+    ]
+  }
+]

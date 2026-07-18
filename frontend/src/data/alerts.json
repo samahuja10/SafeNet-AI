@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "title": "High-risk phishing campaign detected",
+    "category": "Cyber",
+    "description": "Fraudulent OTP messages reported across multiple regions.",
+    "pinned": true,
+    "date": "2026-07-05"
+  },
+  {
+    "id": 2,
+    "title": "Counterfeit currency circulation warning",
+    "category": "Currency",
+    "description": "Retail shops flagged suspicious 500 denomination notes.",
+    "pinned": false,
+    "date": "2026-07-04"
+  }
+]

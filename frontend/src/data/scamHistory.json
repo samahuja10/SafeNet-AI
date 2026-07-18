@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "phone": "+91 98765 43210",
+    "risk": 82,
+    "confidence": 91,
+    "keywords": ["OTP", "account blocked", "urgent"],
+    "action": "Block and report",
+    "date": "2026-07-03"
+  }
+]

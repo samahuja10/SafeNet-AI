@@ -1,0 +1,189 @@
+@import "tailwindcss";
+@import "./darkselect.css";
+
+
+/* ---------------------------
+   Theme
+--------------------------- */
+
+:root {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  min-height: 100vh;
+  transition: background 0.35s ease, color 0.35s ease;
+}
+
+/* ---------------------------
+   Light Theme
+--------------------------- */
+
+html:not(.dark) body {
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+/* ---------------------------
+   Dark Theme
+--------------------------- */
+
+html.dark body {
+  background:
+    radial-gradient(circle at top left, rgba(59,130,246,0.18), transparent 25%),
+    radial-gradient(circle at top right, rgba(14,165,233,0.12), transparent 30%),
+    linear-gradient(135deg, #06111f 0%, #0b1730 40%, #071224 100%);
+  color: #f8fafc;
+}
+
+/* ---------------------------
+   Glass Cards
+--------------------------- */
+
+.glass {
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-radius: 16px;
+  transition: all 0.35s ease;
+}
+
+
+html.dark .glass {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.18);
+}
+
+
+html:not(.dark) .glass {
+  background: rgba(255,255,255,0.92);
+  border: 1px solid #d1d5db;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+
+/* ---------------------------
+   Cyber UI Micro-Interactions
+--------------------------- */
+
+@keyframes glowPulse {
+  0% { box-shadow: 0 0 0 rgba(59,130,246,0.0); }
+  50% { box-shadow: 0 0 24px rgba(59,130,246,0.22); }
+  100% { box-shadow: 0 0 0 rgba(59,130,246,0.0); }
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-60%); }
+  100% { transform: translateX(60%); }
+}
+
+.cyber-glow {
+  box-shadow: 0 0 0 rgba(0,0,0,0);
+  transition: box-shadow 220ms ease, border-color 220ms ease, transform 220ms ease;
+}
+
+.cyber-glow:hover {
+  box-shadow: 0 0 24px rgba(56,189,248,0.18), 0 0 60px rgba(59,130,246,0.12);
+}
+
+.cyber-card-hover {
+  transition: transform 240ms ease, box-shadow 240ms ease, border-color 240ms ease, background-color 240ms ease;
+}
+
+.cyber-card-hover:hover {
+  transform: translateY(-2px);
+}
+
+.cyber-icon-float {
+  transition: transform 260ms ease, filter 260ms ease;
+}
+
+.group:hover .cyber-icon-float {
+  transform: translateY(-2px) rotate(-6deg);
+  filter: drop-shadow(0 0 10px rgba(59,130,246,0.35));
+}
+
+.cyber-arrow-nudge {
+  transition: transform 240ms ease, background-color 240ms ease;
+}
+
+.group:hover .cyber-arrow-nudge {
+  transform: translateX(4px) scale(1.04);
+}
+
+.skeleton-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.skeleton-shimmer::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -60%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.12), transparent);
+  animation: shimmer 1.2s ease-in-out infinite;
+}
+
+/* ---------------------------
+   Gradient Text
+--------------------------- */
+
+
+.gradient-text {
+  background: linear-gradient(90deg, #2563eb, #06b6d4, #8b5cf6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ---------------------------
+   Buttons
+--------------------------- */
+
+.btn-primary {
+  @apply px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white transition-all duration-300 shadow-lg shadow-blue-900/30;
+}
+
+html:not(.dark) .btn-secondary {
+  @apply px-4 py-2 rounded-xl bg-gray-200 hover:bg-gray-300 text-black border border-gray-300 transition-all duration-300;
+}
+
+html.dark .btn-secondary {
+  @apply px-4 py-2 rounded-xl bg-white/10 hover:bg-white/15 text-white border border-white/10 transition-all duration-300;
+}
+
+/* ---------------------------
+   Inputs
+--------------------------- */
+
+.input {
+  @apply w-full px-4 py-3 rounded-xl outline-none transition-all duration-300 focus:ring-2 focus:ring-blue-500;
+}
+
+html.dark .input {
+  @apply bg-white/10 border border-white/10 text-white placeholder:text-slate-400;
+}
+
+html:not(.dark) .input {
+  @apply bg-white border border-gray-300 text-black placeholder:text-gray-500;
+}
+
+/* ---------------------------
+   Layout
+--------------------------- */
+
+.section {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
